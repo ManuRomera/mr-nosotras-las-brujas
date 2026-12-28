@@ -113,7 +113,7 @@ export async function cambiarSesion(cambios) {
 const OPERACIONES = {
   // Lo que llega por socket se filtra: solo claves conocidas de la sesión.
   async sesion({ cambios }) {
-    const validos = Object.fromEntries(Object.entries(cambios ?? {}).filter(([k]) => k in SESION_INICIAL));
+    const validos = Object.fromEntries(Object.entries(cambios ?? {}).filter(([k]) => Object.hasOwn(SESION_INICIAL, k)));
     await game.settings.set(ID, "sesion", { ...sesion(), ...validos });
   }
 };
@@ -125,13 +125,12 @@ export async function pedir(op, datos) {
     ui.notifications.warn("Hace falta un GM conectado para cambiar el estado de la partida.");
     return;
   }
-  game.socket.emit(SOCKET, { op, datos, de: game.userId });
+  game.socket.emit(SOCKET, { op, datos });
 }
 
 export function escucharSocket() {
-  game.socket.on(SOCKET, ({ op, datos, de } = {}) => {
-    // Solo el GM activo aplica operaciones, y solo si las manda otro GM.
-    const quien = de ? game.users.get(de) : null;
-    if (game.users.activeGM?.isSelf && OPERACIONES[op] && quien?.isGM) OPERACIONES[op](datos);
+  game.socket.on(SOCKET, ({ op, datos } = {}, remitente) => {
+    // Solo el GM activo aplica operaciones, y solo si las manda otro GM. El remitente lo pone el servidor: no se puede falsificar.
+    if (game.users.activeGM?.isSelf && Object.hasOwn(OPERACIONES, op) && game.users.get(remitente)?.isGM) OPERACIONES[op](datos ?? {});
   });
 }
