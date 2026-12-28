@@ -117,6 +117,6 @@ Foundry 13 y 14 con `ApplicationV2`, `TypeDataModel` y un único `module/compat.
 
 *Nosotras, las brujas* es de **Hernán D'Andreis** y **Keith Monardes**, con ilustraciones de Ferenike, publicado por **Primigenia Austral**. Este sistema es una implementación no oficial de **Manu Romera** y no tiene relación con la editorial: si lo piden, se retira. Ver [`NOTICE.md`](NOTICE.md).
 
-El código y el arte son [MIT](LICENSE); el arte se generó con IA a partir de una dirección de arte propia, sin material de terceros; las tipografías IM Fell y Caveat, [OFL](fonts/OFL.txt).
+Las tablas del manual se incluyen con permiso y quedan fuera de la licencia MIT. El código y el arte son [MIT](LICENSE); el arte se generó con IA a partir de una dirección de arte propia, sin material de terceros; las tipografías IM Fell y Caveat, [OFL](fonts/OFL.txt).
 
 <p align="center"><sub>MR- · Manu Romera · Digital RPG Design</sub></p>

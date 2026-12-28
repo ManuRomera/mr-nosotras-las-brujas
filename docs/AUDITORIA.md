@@ -67,4 +67,4 @@ Octubre de 2026. Se audita la v1.0.0 contra el dossier de reglas (75 reglas nume
 
 ## 5. Decisión pendiente
 
-**Texto del libro.** Las tablas de conceptos (positivos y de dirección), los arquetipos y las preguntas de vínculo vienen del manual, que es © de sus autores y de Primigenia Austral, y el repositorio es público. Se ha dejado el aviso en `NOTICE.md` y en el README («requiere el manual»). Lo prudente es pedir permiso a la editorial o sustituir las tablas por un importador que las lea del PDF del propio usuario, como en MR- Bruja.
+**Texto del libro.** ✔ *Resuelto el 28-12-2026: Manu declara tener permiso y las tablas se quedan.* Nota original: Las tablas de conceptos (positivos y de dirección), los arquetipos y las preguntas de vínculo vienen del manual, que es © de sus autores y de Primigenia Austral, y el repositorio es público. Se ha dejado el aviso en `NOTICE.md` y en el README («requiere el manual»). Lo prudente es pedir permiso a la editorial o sustituir las tablas por un importador que las lea del PDF del propio usuario, como en MR- Bruja.
